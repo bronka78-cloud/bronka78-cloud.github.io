@@ -1,2 +1,2 @@
-# bronka78-cloud.github.io.
+# bronka78-cloud.github.io
 Bronka 
